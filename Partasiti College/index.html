@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Partasiti College</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page">
+    <header class="hero">
+      <h1>Partasiti College</h1>
+      <p>Partasiti College is a newly built institution designed for a limited number of students seeking a new beginning and a distinctive learning experience.</p>
+    </header>
+
+    <main>
+      <section class="section intro-card">
+        <div class="section-content">
+          <h2>Why Partasiti?</h2>
+          <p>Partasiti College offers more than a degree. We provide a curated boarding environment for selected students who value focus, curiosity, and quiet innovation. Our programs are designed to help applicants grow academically while living within a supportive residential community.</p>
+        </div>
+      </section>
+
+      <section class="section section-grid">
+        <article class="feature-card">
+          <h3>Personalized Learning</h3>
+          <p>Small cohorts and guided courses help each student pursue a path tailored to their strengths and future ambitions.</p>
+        </article>
+
+        <article class="feature-card">
+          <h3>Residential Community</h3>
+          <p>Boarding facilities are crafted to support student wellbeing, study habits, and a sense of belonging away from home.</p>
+        </article>
+
+        <article class="feature-card">
+          <h3>Innovative Curriculum</h3>
+          <p>Choose from thoughtfully selected majors, exploratory electives, and experiential programs designed for a modern campus experience.</p>
+        </article>
+
+        <article class="feature-card">
+          <h3>Academic Mentorship</h3>
+          <p>Each student is paired with a mentor to support progress, encourage inquiry, and help shape a personalized academic plan.</p>
+        </article>
+      </section>
+
+      <section class="section">
+        <div class="section-content">
+          <h2>Who should apply?</h2>
+          <p>We welcome students who are ready for a selective academic environment and who seek an opportunity to start fresh. Ideal applicants are attentive, thoughtful, and ready to join a community where discretion and collaboration matter.</p>
+        </div>
+      </section>
+
+      <section class="section section-grid">
+        <article class="feature-card">
+          <h3>Supportive Campus Life</h3>
+          <p>The college provides structured living spaces, quiet study areas, and safe communal spaces for small-group interaction.</p>
+        </article>
+
+        <article class="feature-card">
+          <h3>Focused Admissions</h3>
+          <p>Applications are reviewed carefully. Only those selected for the Partasiti experience will be invited to join the community.</p>
+        </article>
+      </section>
+
+      <section class="section application-section">
+        <div class="card">
+          <div class="form-header">
+            <h2>Application</h2>
+            <p class="section-note">Complete the form below to submit your application to Partasiti College. This application is reserved for selected candidates.</p>
+          </div>
+          <form id="app-form" class="form" autocomplete="off">
+            <label>
+              Full Name
+              <input type="text" name="name" placeholder="Taylor Monroe" required />
+            </label>
+
+            <label>
+              Email Address
+              <input type="email" name="email" placeholder="taylor.monroe@example.com" required />
+            </label>
+
+            <label>
+              Birthdate
+              <input type="date" name="birthdate" required />
+            </label>
+
+            <label>
+              Gender
+              <select name="gender" required>
+                <option value="">Select gender</option>
+                <option>Female</option>
+                <option>Male</option>
+                <option>Non-binary</option>
+                <option>Prefer not to say</option>
+                <option>Other</option>
+              </select>
+            </label>
+
+            <label>
+              Preferred Pronouns
+              <select name="pronouns" required>
+                <option value="">Select pronouns</option>
+                <option>She/Her</option>
+                <option>He/Him</option>
+                <option>They/Them</option>
+                <option>Prefer not to say</option>
+                <option>Other</option>
+              </select>
+            </label>
+
+            <label>
+              Preferred Major(s)
+              <select name="major" multiple size="7" required>
+                <option value="Physics">Physics</option>
+                <option value="Visual Art">Visual Art</option>
+                <option value="Physical Education">Physical Education</option>
+                <option value="Biology">Biology</option>
+                <option value="Environmental">Environmental Studies</option>
+                <option value="History">History</option>
+                <option value="Economics">Economics</option>
+                <option value="Other">Other</option>
+              </select>
+              <small>Hold Ctrl (Cmd on Mac) to select more than one.</small>
+            </label>
+
+            <label>
+              Please explain why Partasiti College is the right fit for you.
+              <textarea name="question1" rows="3" placeholder="Describe your motivation and fit..." required></textarea>
+            </label>
+
+            <label>
+              Tell us about a time you adapted to a difficult change.
+              <textarea name="question2" rows="3" placeholder="Share how you handled the situation..." required></textarea>
+            </label>
+
+            <label>
+              What academic or personal goals do you want to achieve here?
+              <textarea name="question3" rows="3" placeholder="Describe your goals..." required></textarea>
+            </label>
+
+            <label>
+              Do you still remember them?
+              <textarea name="question4" rows="3" placeholder="Answer honestly..." required></textarea>
+            </label>
+
+            <div class="row">
+              <button type="submit" class="btn">Submit Application</button>
+            </div>
+          </form>
+
+          <div class="secret-code-block">
+            <form id="code-form" class="form" autocomplete="off">
+              <label>
+                Codes
+                <input id="secret-code" type="text" name="code" placeholder="Internal passcode" />
+              </label>
+
+              <div class="row">
+                <button type="submit" class="btn btn-secondary">Check Code</button>
+              </div>
+            </form>
+          </div>
+
+          <div id="result" class="result hidden"></div>
+          <div id="secret" class="secret hidden">
+            <p><strong>Message:</strong> <span id="secret-text"></span></p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Partasiti College  EAdmissions Office, 2026.</p>
+    </footer>
+  </div>
+
+  <!-- .sdrawkcab daer nac eman loohcS eht -->
+  <!-- .moor ni ton si revorbseR eht -->
+  <script src="script.js"></script>
+</body>
+</html>
+
